@@ -1,8 +1,9 @@
 # Emotion Classifier (Deep Learning NLP)
 
-Streamlit web app: "https://emotion-classifier-fpxz8zwc3kjsaennw3hdfc.streamlit.app/"
 
 A multi-class text emotion classification project built with **TensorFlow / Keras** that classifies English text into **6 emotions** (`joy`, `sadness`, `anger`, `fear`, `love`, `surprise`) using the Hugging Face `dair-ai/emotion` dataset.
+
+Streamlit web app: "https://emotion-classifier-fpxz8zwc3kjsaennw3hdfc.streamlit.app/"
 
 ## Dataset Overview
 - **Source:** `dair-ai/emotion` (loaded via Hugging Face `datasets`)
